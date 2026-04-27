@@ -1,6 +1,6 @@
 # GenPass CLI - Gerador de Senhas Seguras
 
-Ferramenta de linha de comando (CLI) desenvolvida em Python para geração de senhas criptograficamente seguras.
+Projeto desenvolvido em Python para geração de senhas seguras.
 
 O projeto foi construído com foco em boas práticas de Qualidade de Software (QA), incluindo arquitetura limpa, validações robustas e testes automatizados.
 
@@ -74,7 +74,7 @@ genpass-cli/
 
 ### Clonar o repositório
 ```bash
-git clone https://github.com/SEU-USUARIO/genpass-cli.git
+git clone https://github.com/giobarros/genpass-cli
 cd genpass-cli
 ```
 
@@ -90,7 +90,6 @@ python -m src.cli
 ---
 
 ## Aprendizados
-- Separação de responsabilidades (CLI vs lógica de negócio)
 - Criação de testes automatizados com Pytest
 - Validação de regras de negócio
 - Uso de geração segura com secrets
