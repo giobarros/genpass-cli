@@ -14,7 +14,7 @@ Fornecer uma aplicação interativa onde o usuário pode definir regras para ger
 
 ## Tecnologias Utilizadas
 
-- Python 3.x  
+- Python 3.14  
 - Click (interface de linha de comando)  
 - Pytest (testes automatizados)  
 - Secrets (geração criptograficamente segura)  
